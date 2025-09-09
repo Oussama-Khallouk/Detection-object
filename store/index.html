@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ESSPORT Clone - Demo Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">ESSPORT</div>
+      <div class="search">
+        <input type="text" placeholder="Search for products" aria-label="Search" />
+        <button aria-label="Search submit">🔍</button>
+      </div>
+      <nav class="account-actions">
+        <a href="#" class="login-link">Login / Register</a>
+        <button class="icon-btn wishlist-btn" data-wishlist-count>♡<span class="badge" aria-label="wishlist count">0</span></button>
+        <button class="icon-btn cart-btn" data-cart-toggle>🛒</button>
+        <div class="cart-summary" data-cart-summary>
+          <span data-cart-total>0.00</span><span class="currency">DHS</span>
+          <small class="muted" data-cart-items>0 items</small>
+        </div>
+      </nav>
+    </div>
+    <div class="subnav">
+      <div class="container subnav-inner">
+        <a class="active" href="#">Home</a>
+        <div class="menu-with-icon">
+          <span>⚽</span>
+          <a href="#">Football Jerseys</a>
+        </div>
+        <div class="menu-with-icon">
+          <span>🏀</span>
+          <a href="#">NBA Jerseys</a>
+        </div>
+        <a href="#">Collections</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <h1>Community for sport's love!</h1>
+            <p>Be part of your team. Support them wherever you go. Let us gear you to become number one fan!</p>
+            <a href="#" class="btn primary">Join us on Instagram</a>
+          </div>
+          <div class="hero-art" role="img" aria-label="Hero promotional imagery"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-heading container">
+      <div class="section-title with-dot">New Arrivals</div>
+      <div class="carousel-controls">
+        <button class="nav prev" data-ca-prev aria-label="Previous">‹</button>
+        <button class="nav next" data-ca-next aria-label="Next">›</button>
+      </div>
+    </section>
+    <section class="container">
+      <div class="carousel" data-carousel>
+        <!-- Slides injected by JS -->
+      </div>
+    </section>
+
+    <section class="container featured">
+      <div class="tabs">
+        <button class="tab active" data-tab="featured">Featured</button>
+        <button class="tab" data-tab="bestseller">Best Seller</button>
+      </div>
+      <div class="content with-sidebar">
+        <aside class="sidebar">
+          <div class="promo"></div>
+          <h3>Vintage Products</h3>
+          <ul class="vintage-list" data-vintage-list></ul>
+        </aside>
+        <div class="grid" data-product-grid>
+          <!-- Grid items injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="brands">
+      <div class="container">
+        <h2 class="section-title center">Our Brands</h2>
+        <div class="brands-track" data-brands>
+          <div class="brand-logo">Umbro</div>
+          <div class="brand-logo">Puma</div>
+          <div class="brand-logo">NR</div>
+          <div class="brand-logo">Nike</div>
+        </div>
+        <div class="dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© ES SPORTS | ALL RIGHTS RESERVED</div>
+      <div class="payments">
+        <span>Stripe</span>
+        <span>PayPal</span>
+        <span>VISA</span>
+        <span>Mastercard</span>
+        <span>AMEX</span>
+        <span>Discover</span>
+        <span>iDeal</span>
+        <span>Sofort</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-whatsapp" aria-label="WhatsApp">💬</div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ESSPORT Clone - Demo Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">ESSPORT</div>
+      <div class="search">
+        <input type="text" placeholder="Search for products" aria-label="Search" />
+        <button aria-label="Search submit">🔍</button>
+      </div>
+      <nav class="account-actions">
+        <a href="#" class="login-link">Login / Register</a>
+        <button class="icon-btn wishlist-btn" data-wishlist-count>♡<span class="badge" aria-label="wishlist count">0</span></button>
+        <button class="icon-btn cart-btn" data-cart-toggle>🛒</button>
+        <div class="cart-summary" data-cart-summary>
+          <span data-cart-total>0.00</span><span class="currency">DHS</span>
+          <small class="muted" data-cart-items>0 items</small>
+        </div>
+      </nav>
+    </div>
+    <div class="subnav">
+      <div class="container subnav-inner">
+        <a class="active" href="#">Home</a>
+        <div class="menu-with-icon">
+          <span>⚽</span>
+          <a href="#">Football Jerseys</a>
+        </div>
+        <div class="menu-with-icon">
+          <span>🏀</span>
+          <a href="#">NBA Jerseys</a>
+        </div>
+        <a href="#">Collections</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <p>Be part of your team. Support them wherever you go. Let us gear you to become number one fan!</p>
+            <a href="#" class="btn primary">Join us on Instagram</a>
+          </div>
+          <div class="hero-art" role="img" aria-label="Hero promotional imagery"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-heading container">
+      <div class="section-title with-dot">New Arrivals</div>
+      <div class="carousel-controls">
+        <button class="nav prev" data-ca-prev aria-label="Previous">‹</button>
+        <button class="nav next" data-ca-next aria-label="Next">›</button>
+      </div>
+    </section>
+    <section class="container">
+      <div class="carousel" data-carousel>
+        <!-- Slides injected by JS -->
+      </div>
+    </section>
+
+    <section class="container featured">
+      <div class="tabs">
+        <button class="tab active" data-tab="featured">Featured</button>
+        <button class="tab" data-tab="bestseller">Best Seller</button>
+      </div>
+      <div class="content with-sidebar">
+        <aside class="sidebar">
+          <div class="promo"></div>
+          <h3>Vintage Products</h3>
+          <ul class="vintage-list" data-vintage-list></ul>
+        </aside>
+        <div class="grid" data-product-grid>
+          <!-- Grid items injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="brands">
+      <div class="container">
+        <h2 class="section-title center">Our Brands</h2>
+        <div class="brands-track" data-brands>
+          <div class="brand-logo">Umbro</div>
+          <div class="brand-logo">Puma</div>
+          <div class="brand-logo">NR</div>
+          <div class="brand-logo">Nike</div>
+        </div>
+        <div class="dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© ES SPORTS | ALL RIGHTS RESERVED</div>
+      <div class="payments">
+        <span>Stripe</span>
+        <span>PayPal</span>
+        <span>VISA</span>
+        <span>Mastercard</span>
+        <span>AMEX</span>
+        <span>Discover</span>
+        <span>iDeal</span>
+        <span>Sofort</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-whatsapp" aria-label="WhatsApp">💬</div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
